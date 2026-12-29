@@ -1,0 +1,41 @@
+{   
+		"Regions":
+			[
+		        {
+		            "country": "United States",
+		            "code": "US",
+                    "currency": "USD"
+		        },
+                 {
+		            "country": "China",
+		            "code": "CN",
+                    "currency": "CNY"
+		        },
+                {
+		            "country": "Japan",
+		            "code": "JP",
+                    "currency": "JPY"
+		        },
+                {
+		            "country": "South Korea",
+		            "code": "KR",
+                    "currency": "KRW"
+		        },
+                {
+		            "country": "Switzerland",
+		            "code": "CH",
+                    "currency": "CHF"
+		        },
+                {
+		            "country": "France",
+		            "code": "FR",
+                    "currency": "EUR"
+		        }
+              
+
+
+            ]
+
+                
+
+}

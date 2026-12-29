@@ -1,0 +1,31 @@
+<mvc:View controllerName="code2.cl2.code2.cl2.b11teamproject1.controller.SampleView"
+    xmlns:mvc="sap.ui.core.mvc" xmlns:l="sap.ui.layout"
+    xmlns="sap.m" xmlns:vbm="sap.ui.vbm" height="100%" displayBlock="true">
+
+    <Page id="page" title="World Map" enableScrolling="false">
+        <l:FixFlex class="fixFlexFixedSize">
+            <l:fixContent>
+                <Panel expandable="true" expanded="true" headerText="Description">
+                    <content>
+                        <VBox class="sapUiTinyMargin">
+                            <Text text="색이 칠해진 국가를 선택하세요."/>
+                        </VBox>
+                    </content>
+                </Panel>
+            </l:fixContent>
+            <l:flexContent>
+                <!-- geoJsonURL을 뷰 속성으로 주는 것이 안전합니다 -->
+                <vbm:AnalyticMap id="vbi" width="100%" height="100%"
+                    initialPosition="20;30;0" initialZoom="2"
+                    regions="{geo>/Regions}">
+                    <vbm:regions>
+                        <vbm:Region code="{geo>code}"
+                            color="{path: 'geo>currency', formatter: '.formatColor'}"
+                            tooltip="{geo>country} ({geo>currency})" 
+                            click=".onRegionClick"/>
+                    </vbm:regions>
+                </vbm:AnalyticMap>
+            </l:flexContent>
+        </l:FixFlex>
+    </Page>
+</mvc:View> 

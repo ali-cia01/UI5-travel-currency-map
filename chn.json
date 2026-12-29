@@ -1,0 +1,163 @@
+{
+  "countries": [
+
+    {
+      "code": "CN",
+      "food" : [
+        
+          
+            { 
+              "country": "중국",
+              "name" : "베이징 카오야",
+              "img_url" : "https://img.pikbest.com/png-images/20240910/-22delicious-chinese-food-vector-art-22_10825997.png!f305cw",
+              "desc" : "바삭하게 구운 오리를 얇은 밀전병과 소스, 채소에 싸 먹는 베이징 대표 요리."
+            },
+
+          
+         
+            { 
+              "country": "중국",
+              "name" : "샤오롱바오",
+              "img_url" :"https://img.pikbest.com/origin/10/10/48/99cpIkbEsTRvt.png!w700wp",
+              "desc" : "얇은 만두피 안에 고기와 뜨거운 육즙이 들어 있는 중국식 찐만두"
+              
+            }
+          
+        
+      ]
+      
+
+    },
+     {
+      "code": "US",
+      "food" : [
+            
+         
+            { 
+              "country": "미국",
+              "name" : "햄버거",
+              "img_url" : "https://img.pikbest.com/png-images/20240609/triple-patty-and-cheese-hamburger-transparent-image_10604717.png!f305cw",
+              "desc" : "소고기 패티와 채소, 치즈 등을 빵 사이에 넣은 대표적인 미국식 패스트 푸드."
+            },
+
+          
+         
+            {
+              "country": "미국",
+              "name" : "피자",
+              "img_url" :"https://img.pikbest.com/png-images/20240601/-beautiful-pizza-on-transparent-background_10593678.png!f305cw",
+              "desc" : "이탈리아에서 유래했지만 미국식 피자 문화로 발전해 대중적으로 사랑받는 음식"
+              
+            }
+          
+        
+      ]
+
+    },
+     {
+      "code" : "FR",
+      "food" : [
+            
+         
+            {
+              "country": "프랑스",
+              "name" : "크루아상",
+              "img_url" : "https://img.pikbest.com/origin/10/13/08/04hpIkbEsTBbR.png!f305cw",
+              "desc" : "겹겹이 쌓인 반죽에 버터를 넣어 구운 프랑스의 대표적인 페이스트리."
+            },
+
+          
+         
+            {
+              "country": "프랑스",
+              "name" : "라따뚜이",
+              "img_url" :"https://img.pikbest.com/png-images/20240728/rustic-vegetables-mediterranean-cuisine-country-style-cooking-traditional-_10684721.png!f305cw",
+              "desc" : "가지, 호박, 토마토, 파프리카 등 다양한 채소를 넣고 익힌 프랑스 남부 전통 요리."
+              
+            }
+          
+        
+      ]
+
+
+    },
+    {
+      "code" : "JP",
+      "food" : [
+            
+         
+            { 
+              "country": "일본",
+              "name" : "스시",
+              "img_url" : "https://img.pikbest.com/png-images/20250422/a-premium-sushi-platter-beautifully-arranged-with-assorted-rolls-and-garnishes_11680819.png!f305cw",
+              "desc" : "식초로 간을 한 밥에 생선이나 해산물 등을 올려 먹는 일본 대표 음식."
+            },
+
+          
+        
+            {
+              "country": "일본",
+              "name" : "라멘",
+              "img_url" :"https://img.pikbest.com/png-images/20260509/delicious-ramen-bowl-with-noodles-and-toppings_18898374.jpg!f305cw",
+              "desc" : "진한 육수에 면과 차슈, 계란 등을 넣어 먹는 일본식 면 요리."
+              
+            }
+          ]
+        
+      
+    },
+    {
+      "code" : "KR",
+      "food" : [
+            
+          
+            { 
+              "country": "한국",
+              "name" : "비빔밥",
+              "img_url" : "https://img.pikbest.com/png-images/20251112/korean-bibimbap-with-fried-egg-beef-vegetables-and-gochujang-sauce_12024199.jpg!f305cw",
+              "desc" : "밥 위에 여러 가지 나물과 고기, 계란 등을 올리고 고추장과 함께 비벼 먹는 음식."
+            },
+
+          
+         
+            { 
+              "country": "한국",
+              "name" : "불고기",
+              "img_url" :"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjvab57YszUDJ7AzQE_8sWM-m56tr-lDZxSil7HbjI_w&s=10%22",
+              "desc" : "얇게 썬 소고기를 간장, 마늘, 설탕 등으로 양념해 구워 먹는 음식."
+              
+            }
+          
+        
+          ]
+    },
+    {
+      "code" : "CH",
+      "food" : [
+            
+         
+            { 
+              "country": "스위스",
+              "name" : "치즈 퐁듀",
+              "img_url" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuDuECYmxGudYbey3Z8FLT87SoWh0vjhDEJh21rIlYiQ&s=10",
+              "desc" : "녹인 치즈에 빵을 찍어 먹는 스위스의 대표적인 전통 음식."
+            },
+
+          
+          
+            { 
+              "country": "스위스",
+              "name" : "뢰스티",
+              "img_url" :"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnfqvjFV7S66hdFelC4FpliuPsTU7eg5lmpQc8T0SJ2g&s=10",
+              "desc" : "감자를 잘게 썰거나 갈아서 둥글고 납작하게 부쳐낸 스위스식 감자 요리."
+              
+            }
+          
+        
+      ]
+    }
+
+
+    
+  ]
+}

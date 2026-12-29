@@ -1,0 +1,197 @@
+<mvc:View controllerName="code2.cl2.code2.cl2.b11teamproject1.controller.SecondView"
+    xmlns:mvc="sap.ui.core.mvc" xmlns:l="sap.ui.layout"
+    xmlns="sap.m" xmlns:vbm="sap.ui.vbm" height="100%" displayBlock="true" 
+    xmlns:viz="sap.viz.ui5.controls"
+    xmlns:t="sap.ui.table"
+    xmlns:layout="sap.ui.layout"
+    xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds"
+    xmlns:viz.data="sap.viz.ui5.data">
+
+
+    <Page id="page2" title="Let's Travel with us" enableScrolling="true">
+    <Button text="Map" type="Emphasized" icon="sap-icon://geographic-bubble-chart" press=".Tomap"/>
+    <VBox >
+     <Panel headerText="Check your Budget!" class="sapUiResponsiveMargin" width="90rem">
+
+            <content>
+                <HBox width="1150px" class="chartImageContainer">
+                    <viz:VizFrame id="idVizFrame" vizType="dual_bar" height="600px" width="1150px">
+                        <viz:dataset>
+                            <viz.data:FlattenedDataset data="{ratesModel>/rates}">
+                                <viz.data:dimensions>
+                                    <viz.data:DimensionDefinition name="Country / Currency" value="{ratesModel>countryCurrency}" />
+                                </viz.data:dimensions>
+                                <viz.data:measures>
+                                    <viz.data:MeasureDefinition name="Live exchange rate" value="{ratesModel>rate}" />
+                                    <viz.data:MeasureDefinition name="Big Mac USD price ratio (US = 1.0)" value="{ratesModel>bigMacPriceRatio}" />
+                                </viz.data:measures>
+                            </viz.data:FlattenedDataset>
+                        </viz:dataset>
+                        <viz:feeds>
+                            <viz.feeds:FeedItem uid="valueAxis" type="Measure" values="Live exchange rate" />
+                            <viz.feeds:FeedItem uid="valueAxis2" type="Measure" values="Big Mac USD price ratio (US = 1.0)" />
+                            <viz.feeds:FeedItem uid="categoryAxis" type="Dimension" values="Country / Currency" />
+                        </viz:feeds>
+                    </viz:VizFrame>
+                    <Image
+                        src="https://cdn-icons-png.flaticon.com/512/17752/17752080.png"
+                        alt="환율 이미지"
+                        class="chartSideImage chartRateImage"
+                        width="115px"
+                        height="115px" />
+                    <Image
+                        src="https://cdn-icons-png.flaticon.com/512/5787/5787016.png"
+                        alt="햄버거 이미지"
+                        class="chartSideImage chartBurgerImage"
+                        width="115px"
+                        height="115px" />
+                </HBox>
+
+    
+                 <t:Table
+                rows="{ratesModel>/rates}"
+                paste="onPaste"
+                ariaLabelledBy="gridset"
+                selectionMode="None"
+                visibleRowCount="6">
+
+            <t:columns>
+
+                <t:Column width="11rem" hAlign="Left">
+                    <Label text="국가 / 통화"/>
+                
+                    <t:template>
+                        <Text  text="{ratesModel>countryCurrency}" wrapping="false"/>
+                    </t:template>
+
+                </t:Column>
+
+                <t:Column width="11rem" hAlign="Right">
+                    <Label text="실시간 환율"/>
+                
+                    <t:template>
+                        <Text  text="{ratesModel>liveRate}" wrapping="false"/>
+                    </t:template>
+
+                </t:Column>
+
+                <t:Column width="11rem" hAlign="Right">
+                    <Label text="현지 가격"/>
+                
+                    <t:template>
+                        <Text  text="{ratesModel>localPrice}" wrapping="false"/>
+                    </t:template>
+
+                </t:Column>
+
+                <t:Column width="11rem" hAlign="Right">
+                    <Label text="USD 가격"/>
+                
+                    <t:template>
+                        <Text  text="{ratesModel>usdPrice}" wrapping="false"/>
+                    </t:template>
+
+                </t:Column>
+
+                <t:Column width="11rem" hAlign="Right">
+                    <Label text="원화 환산"/>
+                
+                    <t:template>
+                        <Text  text="{ratesModel>krwPrice}" wrapping="false"/>
+                    </t:template>
+
+                </t:Column>
+
+                <t:Column width="11rem" hAlign="Right">
+                    <Label text="달러 대비"/>
+                
+                    <t:template>
+                        <Text  text="{ratesModel>indexPercent}" wrapping="false"/>
+                    </t:template>
+
+                </t:Column>
+
+            </t:columns>
+            
+            </t:Table>
+
+                <Link
+                    class="sapUiSmallMarginTop"
+                    text="출처: LiveBigMac - Big Mac Index 2026"
+                    href="https://www.livebigmac.com/big-mac-index-2026"
+                    target="_blank" />
+
+            </content>
+        </Panel>
+        
+        <!-- 대표 음식 -->
+
+         <Panel headerText="Signature Menu" class="sapUiResponsiveMargin" width="90rem">
+        <VBox>
+
+        <Title text="TOP 2" class="sapUiSmallMargin" level="H4"/>
+
+        <List items="{view>/foods}">
+            <CustomListItem>
+                <HBox alignItems="Center" class="sapUiSmallMargin">
+                    <Image
+                        src="{view>img_url}"
+                        width="15rem"
+                        height="15rem"
+                        class="sapUiSmallMarginEnd"
+                        densityAware="false" />
+                    <VBox>
+                        <Title text="{view>name}" level="H2" />
+                        <Title text="{view>desc}" level="H2"/>
+                    </VBox>
+                </HBox>
+            </CustomListItem>
+        </List>
+    </VBox>
+
+
+        </Panel>
+
+
+
+
+    <!-- 위 태그 건드리지 x -->
+     <Panel headerText="Make your Booking!" class = "sapUiResponsiveMargin" width = "auto">
+
+    <HBox alignItems="Center" justifyContent="Start">
+
+
+     <HBox alignItems="Center" class="sapUiLargeMarginEnd">
+    <Image 
+        src = "https://cdn-icons-png.flaticon.com/512/3762/3762131.png"
+        alt = "플래티콘 이미지"
+        height="150px"
+        width="180px" />
+    </HBox>
+
+
+
+    <HBox alignItems="Center" class="sapUiLargeMarginEnd">
+    <Image
+        src="https://logos-world.net/wp-content/uploads/2022/05/Skyscanner-Logo.png"
+        alt="스카이스캐너 이미지"
+        height="210px"
+         />
+        <Button text= "BOOK" type="Emphasized" icon="sap-icon://flight"
+                class="sapUiTinyMarginBegin" id="skybutton" press=".booking1" width="120px" />
+    </HBox>
+
+    <HBox alignItems="Center">
+    <Image
+        src="https://logos-world.net/wp-content/uploads/2020/06/AirBnb-Logo.png"
+        alt="에어비앤비 이미지"
+        height="145px" />
+        <Button text= "BOOK" type="Negative" icon="sap-icon://home"
+                class="sapUiTinyMarginBegin" id = "airbutton" press=".booking2" width="110px" />
+     </HBox>
+  
+  </HBox>
+    </Panel>
+</VBox>
+    </Page>
+</mvc:View>

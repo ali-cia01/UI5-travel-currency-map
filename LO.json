@@ -1,0 +1,89 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "US",
+      "properties": {
+        "code": "US",
+        "name": "United States"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [[-125, 50], [-65, 50], [-65, 25], [-125, 25], [-125, 50]]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CN",
+      "properties": {
+        "code": "CN",
+        "name": "China"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [[73, 53], [135, 53], [135, 18], [73, 18], [73, 53]]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "JP",
+      "properties": {
+        "code": "JP",
+        "name": "Japan"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [[129, 45], [146, 45], [146, 30], [129, 30], [129, 45]]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "KR",
+      "properties": {
+        "code": "KR",
+        "name": "South Korea"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [[124, 38], [131, 38], [131, 33], [124, 33], [124, 38]]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CH",
+      "properties": {
+        "code": "CH",
+        "name": "Switzerland"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [[6, 47], [10, 47], [10, 45], [6, 45], [6, 47]]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FR",
+      "properties": {
+        "code": "FR",
+        "name": "France"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [[-5, 51], [9, 51], [9, 42], [-5, 42], [-5, 51]]
+        ]
+      }
+    }
+  ]
+}
